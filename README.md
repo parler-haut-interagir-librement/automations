@@ -83,7 +83,9 @@ minute.
 
 ## Requirements
 
-PHP 8.5 or later, and Symfony 8.2 components. Doctrine DBAL 4.5 or later for the database stores.
+PHP 8.5 or later, and Symfony 8.2.2 components. Doctrine DBAL 4.5 or later for the database stores.
+
+`phil/ddd` 0.1, without a framework, gives the errors of the domain the `DomainError` an application catches them by.
 
 ## Contributing
 
