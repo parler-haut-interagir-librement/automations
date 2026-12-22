@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ac52a901fe346e56a7cbba613ca40358eec76ebc6995d8242805cf37f951b13d -->
+<!-- phil-dev source-sha256=6a7aa8d8cbe139ce64256875b4fce83c2aa31b14e42e1926790f3f2c2acbe0ca -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/automations` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-22
+
+### Corrigé
+
+- Un délai, une reprise et le bail d'une exécution durent le temps prévu autour d'un changement d'heure, quand l'horloge
+  est dans un fuseau qui en a un : l'écart était d'une heure.
 
 ## 0.1.4-alpha - 2026-12-18
 
